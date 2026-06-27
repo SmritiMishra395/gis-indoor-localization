@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+/* ===== LIGHT THEME (default) ===== */
+:root {
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-base-950: #f8fafc;
+  --color-base-900: #ffffff;
+  --color-base-850: #f1f5f9;
+  --color-base-800: #e2e8f0;
+  --color-base-700: #cbd5e1;
+  --color-base-600: #94a3b8;
+  --color-base-500: #64748b;
+  --color-base-400: #475569;
+  --color-base-300: #334155;
+  --color-base-200: #1e293b;
+  --color-base-100: #0f172a;
+
+  --color-signal-500: #0d9488;
+  --color-signal-400: #14b8a6;
+  --color-signal-600: #0f766e;
+
+  --color-amber-signal: #d97706;
+  --color-coral: #dc2626;
+  --color-violet-deep: #7c3aed;
+
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-hover: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ===== DARK THEME ===== */
+[data-theme="dark"] {
+  --color-base-950: #06090f;
+  --color-base-900: #0a0f18;
+  --color-base-850: #0d1420;
+  --color-base-800: #121a28;
+  --color-base-700: #1a2434;
+  --color-base-600: #263347;
+  --color-base-500: #3a4a64;
+  --color-base-400: #5b6e8c;
+  --color-base-300: #8b9bb5;
+  --color-base-200: #b8c4d8;
+  --color-base-100: #e2e8f2;
+
+  --color-signal-500: #2dd4bf;
+  --color-signal-400: #5eead4;
+  --color-signal-600: #14b8a6;
+
+  --color-amber-signal: #f0b429;
+  --color-coral: #ff5c5c;
+  --color-violet-deep: #7c6cf6;
+
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+html, body, #root {
+  min-height: 100vh;
+}
+
+body {
+  background: var(--color-base-950);
+  color: var(--color-base-100);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth transitions for theme switch */
+*, *::before, *::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.2s ease, box-shadow 0.3s ease;
+}
+
+/* Recharts tooltip override */
+.recharts-tooltip-wrapper { z-index: 50; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-base-900); }
+::-webkit-scrollbar-thumb { background: var(--color-base-600); border-radius: 99px; }
