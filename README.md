@@ -45,4 +45,5 @@ npm run dev
 WiFi RSSI Scan (520 APs) → Preprocessing → Random Forest → Building + Floor + Coordinates
 ```
 
-Built by **Smriti Mishra** — ML & IoT Intern, Integrated Big Data & IoT Lab
+Built by **Smriti Mishra** — (https://www.linkedin.com/in/smriti-mishra-17a140302/)
+
